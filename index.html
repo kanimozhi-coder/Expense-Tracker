@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+  </head>
+  <body>
+    <!doctype html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Expense Tracker</title>
+
+        <link rel="stylesheet" href="style.css" />
+      </head>
+
+      <body>
+        <div class="container">
+          <!-- Header -->
+          <header class="header">
+            <h1>Expense Tracker</h1>
+            <p>Track your income and expenses</p>
+          </header>
+
+          <!-- Summary -->
+          <section class="summary">
+            <div class="balance-card">
+              <p>Current Balance</p>
+              <h2 id="balance">₹0.00</h2>
+            </div>
+
+            <div class="summary-details">
+              <div class="summary-box income">
+                <p>Total Income</p>
+                <h3 id="income">₹0.00</h3>
+              </div>
+
+              <div class="summary-box expense">
+                <p>Total Expenses</p>
+                <h3 id="expense">₹0.00</h3>
+              </div>
+            </div>
+          </section>
+
+          <!-- Add Transaction -->
+          <section class="transaction-form">
+            <h2>Add Transaction</h2>
+
+            <form id="form">
+              <div class="form-group">
+                <label for="description">Description</label>
+                <input type="text" id="description" placeholder="e.g. Salary, Food, Bus" />
+              </div>
+
+              <div class="form-group">
+                <label for="amount">Amount</label>
+                <input type="number" id="amount" placeholder="Enter amount" />
+              </div>
+
+              <div class="form-group">
+                <label for="type">Type</label>
+                <select id="type">
+                  <option value="income">Income</option>
+                  <option value="expense">Expense</option>
+                </select>
+              </div>
+
+              <button type="submit" class="add-btn">Add Transaction</button>
+            </form>
+          </section>
+
+          <!-- Transactions -->
+          <section class="transactions">
+            <div class="transactions-header">
+              <h2>Transactions</h2>
+
+              <select id="filter">
+                <option value="all">All</option>
+                <option value="income">Income</option>
+                <option value="expense">Expenses</option>
+              </select>
+            </div>
+
+            <ul id="transaction-list" class="transaction-list">
+              <!-- JavaScript will generate transactions here -->
+            </ul>
+          </section>
+        </div>
+
+        <script src="script.js"></script>
+      </body>
+    </html>
+  </body>
+</html>
