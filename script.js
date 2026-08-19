@@ -27,4 +27,6 @@ trans_btn.addEventListener("click", function (event) {
   event.preventDefault();
   transaction();
   console.log(state.transactions);
+  console.log(state.transactions);
+  console.log(state.transactions);
 });
