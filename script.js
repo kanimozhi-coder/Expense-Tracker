@@ -3,6 +3,7 @@ const amount = document.querySelector("#amount");
 const type = document.querySelector("#type");
 const trans_btn = document.querySelector(".add-btn");
 const income = document.querySelector("#income");
+const list = document.querySelector("#transaction-list");
 
 const state = {
   transactions: [],
@@ -26,7 +27,19 @@ const transaction = function () {
 trans_btn.addEventListener("click", function (event) {
   event.preventDefault();
   transaction();
-  console.log(state.transactions);
-  console.log(state.transactions);
+  renderTransactions();
   console.log(state.transactions);
 });
+
+const renderTransactions = function () {
+  list.innerHTML = "";
+  state.transactions.forEach((transaction) => {
+    const li = document.createElement("li");
+    li.innerHTML = `
+    <span>${transaction.description}</span>
+    <span>${transaction.amount}</span>
+    <span>${transaction.type}</span>
+    `;
+    list.append(li);
+  });
+};
